@@ -139,5 +139,5 @@ It serves as a reference for security analysts and developers to **restrict file
 ---
 ---
 
-You can use ZIP file validation to ensure that all potentially dangerous file extensions are detected and blocked before extraction or upload
+You can use ZIP [file validation](https://github.com/adityasingh108/tools/blob/master/File%20Upload%20Test%20Case/test_upload_files.zip) to ensure that all potentially dangerous file extensions are detected and blocked before extraction or upload
 ---
