@@ -35,7 +35,7 @@ This project requires Python 3.8+ and pip.
   **Clone the repository:**
     ```sh
     git clone (https://github.com/adityasingh108/tools)
-    cd [Sexurit headers]
+    cd [Security headers]
     ```
 
 
