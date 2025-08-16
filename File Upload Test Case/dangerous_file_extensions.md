@@ -137,3 +137,7 @@ It serves as a reference for security analysts and developers to **restrict file
 - Rename files to safe names and strip special characters
 
 ---
+---
+
+You can use ZIP file validation to ensure that all potentially dangerous file extensions are detected and blocked before extraction or upload
+---
