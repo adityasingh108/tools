@@ -92,6 +92,12 @@ These payloads are valid files of one type (like an image) but also contain exec
 - Test duplicate filenames for overwrites  
 - Attempt upload of **symbolic links / shortcuts**  
 
+### 9. Big file
+- Upload big file on the server  
+- Test if any limitation is implemeted  
+- You can use the https://testfile.org/ to download Big test files
+  
+  
 ## 📜 License
 
 Distributed under the MIT License. See the `LICENSE` file for more information.
