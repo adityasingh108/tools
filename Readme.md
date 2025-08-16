@@ -18,34 +18,7 @@ Here is a list of the tools currently under development in this repository.
 | Tool Name         | Description                                     | Status          |
 | ----------------- | ----------------------------------------------- | --------------- |
 | **[Analyze Security headers ]** |This command-line tool analyzes a web application's HTTP headers to quickly assess its security posture. It reports on the presence of critical security headers and provides actionable recommendations for hardening the server configuration.. | `In Development`|
+| **[File upload test case ]** |A curated collection of payloads and test cases designed for testing file upload vulnerabilities in web applications. This repository serves as a practical resource for security researchers, penetration testers, and developers.. | `In Development`|
+ 
 
 
----
-
-## 🚀 Getting Started
-
-To get a local copy up and running, follow these simple steps.
-
-### Prerequisites
-
-This project requires Python 3.8+ and pip.
-
-### Installation
-
-  **Clone the repository:**
-    ```sh
-    git clone (https://github.com/adityasingh108/tools)
-    cd [Security headers]
-    ```
-
-
-## Usage
-
-Provide instructions and examples on how to use your tools.
-
-to run **[security headers]**:
-```sh
-python header_analyzer.py --target example.com --port 80,443
-```
-
----
