@@ -17,8 +17,8 @@ Here is a list of the tools currently under development in this repository.
 
 | Tool Name         | Description                                     | Status          |
 | ----------------- | ----------------------------------------------- | --------------- |
-| **[[Analyze Security headers]([https://github.com/adityasingh108/tools/tree/master/Security_headers])) ]** |This command-line tool analyzes a web application's HTTP headers to quickly assess its security posture. It reports on the presence of critical security headers and provides actionable recommendations for hardening the server configuration.. | `In Development`|
-| **[[File upload test case]([https://github.com/adityasingh108/tools/tree/master/File%20Upload%20Test%20Case])) ]** |A curated collection of payloads and test cases designed for testing file upload vulnerabilities in web applications. This repository serves as a practical resource for security researchers, penetration testers, and developers.. | `In Development`|
+| **[Analyze Security headers](https://github.com/adityasingh108/tools/tree/master/Security_headers)** |This command-line tool analyzes a web application's HTTP headers to quickly assess its security posture. It reports on the presence of critical security headers and provides actionable recommendations for hardening the server configuration.. | `In Development`|
+| **[File upload test case](https://github.com/adityasingh108/tools/tree/master/File%20Upload%20Test%20Case)** |A curated collection of payloads and test cases designed for testing file upload vulnerabilities in web applications. This repository serves as a practical resource for security researchers, penetration testers, and developers.. | `In Development`|
  
 
 
